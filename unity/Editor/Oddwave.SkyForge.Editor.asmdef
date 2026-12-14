@@ -1,0 +1,1 @@
+{"name":"Oddwave.SkyForge.Editor","rootNamespace":"Oddwave.SkyForge.Editor","references":["Oddwave.SkyForge","Unity.RenderPipelines.Universal.Runtime","Unity.RenderPipelines.Core.Runtime"],"includePlatforms":["Editor"]}
